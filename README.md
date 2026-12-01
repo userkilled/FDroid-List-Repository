@@ -3988,3 +3988,17 @@ https://store.solvypay.app/repo
 BF C4 0F 99 C3 E5 32 47 FE 82 35 C5 18 A0 70 11 22 B4 C4 B9 40 33 6D D1 72 13 EA 7C B2 C8 45 5D
 
 
+## Idle Engineers
+https://fdroid.idleengineers.com/fdroid/repo
+
+* fingerprint: *
+1E BC D9 11 A8 55 B2 D1 81 B0 96 D8 A6 1A 1A 91 13 A7 09 C7 83 9D 34 BD BD FB E5 11 97 C6 EA CF
+
+
+## Idle Engineers (Archive)
+https://fdroid.idleengineers.com/fdroid/archive
+
+* fingerprint: *
+1E BC D9 11 A8 55 B2 D1 81 B0 96 D8 A6 1A 1A 91 13 A7 09 C7 83 9D 34 BD BD FB E5 11 97 C6 EA CF
+
+
