@@ -4002,3 +4002,171 @@ https://fdroid.idleengineers.com/fdroid/archive
 1E BC D9 11 A8 55 B2 D1 81 B0 96 D8 A6 1A 1A 91 13 A7 09 C7 83 9D 34 BD BD FB E5 11 97 C6 EA CF
 
 
+## Aura App Official Repository
+https://repo.auraflix.website
+
+* fingerprint: *
+47 5F DC E7 96 6B A7 1C 23 34 B5 81 4F 4F AE E3 D1 DB 6A C6 F6 D4 50 1A F0 00 8E 79 1E FB DB 98
+
+
+## Serveurs du Peuple
+https://fdroid.serveursdupeuple.net/repo
+
+* fingerprint: *
+20 E3 E1 EE 78 13 57 D1 8B C1 09 51 7B 49 2A 6D A6 A2 E1 44 92 7E 69 5E B4 B6 A9 28 42 E4 C3 C9
+
+
+## ChoreApp 
+https://raw.githubusercontent.com/Ahzed11/chore-app-fdroid/main/fdroid/repo
+
+* fingerprint: *
+52 FB 3A 30 7B A6 BA 31 BE 81 CB 6A 5F C5 0B 13 96 13 97 DC 38 6C 64 5E B3 81 D3 CB ED 0E 4E 5A
+
+
+## threestar
+https://raw.githubusercontent.com/2plus1star/fdroid/refs/heads/main/repo
+
+* fingerprint: *
+25 72 8A 2A 07 34 A0 4C 59 6C 44 E7 45 E7 B5 C4 90 68 80 2D 06 3D 0D 76 94 7A F0 8B 0B BF 66 09
+
+
+## diegoguz2021-dev
+https://raw.githubusercontent.com/diegoguz2021-dev/MI-App-FDRoid/refs/heads/main/repo
+
+* fingerprint: *
+EE 92 F4 69 88 20 FC 5A D9 28 6B 8F 57 31 47 8F 4D F4 55 95 B5 92 E0 98 BD 0F 1E EE A4 CA 28 18
+
+
+## Chomusuke
+https://fdroid.chomusuke.dev/repo
+
+* fingerprint: *
+96 B8 4F E8 7C 78 D0 44 B7 E0 DB 6C 29 F1 15 64 03 17 BB F5 22 8B 2F 43 5F 26 FE F9 DC E7 7F 12
+
+
+## AoEiuV020
+https://raw.githubusercontent.com/AoEiuV020/f-droid-repo/refs/heads/gh-pages/repo
+
+* fingerprint: *
+67 6A 01 00 72 7D 2C E1 63 AE 69 38 4E 34 6D DD F0 C0 97 4F 67 57 60 85 CF 75 91 4F 44 AF 41 C0
+
+
+## Programador-Angel
+https://raw.githubusercontent.com/Programador-Angel/nila-fdroid/refs/heads/main/repo
+
+* fingerprint: *
+C0 01 A3 41 97 8A 80 DF 4F E8 4F 40 BC BD 69 9C 36 5A 68 F9 E0 FA F8 9A 3A 43 2B 50 2F 6C FC 17
+
+
+## fdroid.pia309.com
+https://fdroid.pia309.com/repo
+
+* fingerprint: *
+24 B1 BB 3F 46 8A B9 48 51 26 61 0E 86 FB 22 6B 82 A6 19 5E 4D 90 D6 9F 3D 25 25 9F FF D9 74 58
+
+
+## Atlautla
+https://raw.githubusercontent.com/eaifw-coder/fdroid-repo/refs/heads/main/repo
+
+* fingerprint: *
+47 C6 48 D3 3E 70 A4 F5 E0 F6 E2 5E 66 D6 B5 2E DF 5F 76 E7 C0 61 E0 96 67 91 76 DA 17 DA E7 4B
+
+
+## giselasolis008
+https://raw.githubusercontent.com/giselasolis008/mi-repositorio-fdroid/refs/heads/main/repo
+
+* fingerprint: *
+A9 D3 3E 02 A3 9D 61 1E 72 5E DB A3 91 0E DD F5 3C 9E 62 AE 10 6B 54 44 0F F9 DB 8C 83 31 95 B4
+
+
+## Talk Balance
+https://fdroid.joanmarcriera.es/repo
+
+* fingerprint: *
+01 6B 7A 79 74 FA 44 A3 B1 FC 59 60 03 4A A7 ED 62 29 89 32 E4 CB 0D 8A BA 31 A8 59 AC 7D 3E 20
+
+
+## manzari
+https://fdroid.manzari.dev/fdroid/repo
+
+* fingerprint: *
+85 77 64 CA F0 02 A8 A2 DC CC FB 9F 3D A9 13 E0 56 60 2A 01 70 D5 B4 85 12 85 18 06 D1 CC 27 4F
+
+
+## manzari (archive)
+https://fdroid.manzari.dev/fdroid/archive
+
+* fingerprint: *
+85 77 64 CA F0 02 A8 A2 DC CC FB 9F 3D A9 13 E0 56 60 2A 01 70 D5 B4 85 12 85 18 06 D1 CC 27 4F
+
+
+## Mitakt
+https://fdroid.mitakt.com/repo
+
+* fingerprint: *
+E8 BC A2 55 E5 C9 FE 39 71 D5 58 C0 29 75 24 74 85 E5 BE CA 4F 3C E6 6E 58 44 ED A7 E9 7A 53 91
+
+
+## Mitakt archive
+https://fdroid.mitakt.com/archive
+
+* fingerprint: *
+E8 BC A2 55 E5 C9 FE 39 71 D5 58 C0 29 75 24 74 85 E5 BE CA 4F 3C E6 6E 58 44 ED A7 E9 7A 53 91
+
+
+## mhdapp
+https://fdroid.mhdapp.dev/repo
+
+* fingerprint: *
+9D B0 31 65 B2 2B A8 4F 16 FF CC B9 7A 74 7F AC BA 49 6E 39 BC 0B 20 BE FA 5D F0 86 2E CA 36 9C
+
+
+## CipherOS
+https://fdroid.cipheros.org.in/repo
+
+* fingerprint: *
+B4 1C 3B DA 13 A1 93 6B 3B E6 8E DC 7E 6B 29 F5 84 FB 13 67 71 5E D8 A9 52 E8 73 7B 03 DD 2C BF
+
+
+## Sanchia
+https://fdroid.dracore.io/repo
+
+* fingerprint: *
+8E 98 9F F2 1A DD 8E 1D EB 83 FD BE F4 88 0C D8 D8 A6 BF A6 67 4B 19 F4 27 B0 EA AB A6 0F 88 5C
+
+
+## Lars
+https://fdroid.hoeyer.eu/fdroid/repo
+
+* fingerprint: *
+09 3B 74 F4 35 E1 91 4E D2 29 51 73 57 73 BE CD 9B E8 0F 17 BF 9B A2 A9 DB 65 4B BA BF 59 F4 9F
+
+
+## Zapret
+https://git.zapret.moe/fdroid/repo
+
+* fingerprint: *
+DF 0A 72 D4 B3 19 B6 51 62 13 56 05 E2 9C 84 AE 12 0D AB 94 DA 23 73 78 EA 9F E7 94 96 8A 81 A6
+
+
+## BreathGate
+https://raw.githubusercontent.com/Aureliusxradix/fdroid/refs/heads/main/repo
+
+* fingerprint: *
+A8 59 EA FD A0 21 90 53 FF EE EA 63 15 5C DB 4C 62 B1 29 59 F6 1D F5 3A 38 39 B5 55 4B B8 E5 04
+
+
+## paxel
+https://raw.githubusercontent.com/paxel/fdroid/refs/heads/main/repo
+
+* fingerprint: *
+2B C5 64 45 C8 94 1E 06 0D DD 47 E3 B6 D9 4B DB 96 1D 5C 0B 38 54 F7 54 52 0F D1 81 A4 F8 58 E8
+
+
+## Jonayo Downloader
+https://raw.githubusercontent.com/jonayooficial/jonayodownloader-fdroid/refs/heads/main/repo
+
+* fingerprint: *
+BC 33 CD 1A 63 21 C8 B7 D9 9A CE 3F 65 6B DF 14 0C F0 81 23 37 AA 53 CC 26 D4 F9 6E 1C F9 51 6B
+
+
