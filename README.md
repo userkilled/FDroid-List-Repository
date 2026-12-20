@@ -4170,3 +4170,10 @@ https://raw.githubusercontent.com/jonayooficial/jonayodownloader-fdroid/refs/hea
 BC 33 CD 1A 63 21 C8 B7 D9 9A CE 3F 65 6B DF 14 0C F0 81 23 37 AA 53 CC 26 D4 F9 6E 1C F9 51 6B
 
 
+## Naron
+https://chlebqowy.github.io/naron/fdroid/repo
+
+* fingerprint: *
+0C AB C5 ED E9 F3 3F 3A 17 8F BB 8A F3 6A A9 FD 9C C2 F3 6D F0 FD 2B A5 76 A2 3F A5 CD 47 4E 12
+
+

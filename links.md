@@ -98,3 +98,7 @@ https://guardianproject-wind.s3.amazonaws.com/fdroid/repo?fingerprint=182CF464D2
 ```
 https://pikasim.com/fdroid/repo?fingerprint=A00DEFCFB5B914DBF40333707AAC5130F23C622318478C9D3D89CDE19F472826
 ```
+# Naron
+```
+https://chlebqowy.github.io/naron/fdroid/repo?fingerprint=0CABC5EDE9F33F3A178FBB8AF36AA9FD9CC2F36DF0FD2BA576A23FA5CD474E12
+```
